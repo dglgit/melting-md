@@ -1,0 +1,6 @@
+source leaprc.protein.ff14SB
+source leaprc.gaff
+set default PBRadii mbondi2
+pdbProt = loadpdb 1gfl_single.pdb
+saveAmberParm pdbProt 1gfl_single.prmtop 1gfl_single.inpcrd
+quit

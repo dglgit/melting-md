@@ -1,0 +1,13 @@
+{
+    "pdb":"1gfl_single.pdb",
+    "output_root":"outputs/destroy_gfp1",
+    "temperatures":[500],
+    "start":null,
+    "end":null,
+    "step":null,
+    "step_time_fs":2,
+    "eq_steps":500000,
+    "eq_temperature":300,
+    "steps_per_temp":5000000,
+    "dcd_interval":1000
+}
